@@ -1,3 +1,4 @@
+google.com, pub-1883486402445889, DIRECT, f08c47fec0942fa0
 taurusx.com, 70097, RESELLER
 themediagrid.com, B8N9YH, RESELLER, 35d5010d7789b49d
 themediagrid.com, FALINO, RESELLER, 9fac4a4a87c2a44f
