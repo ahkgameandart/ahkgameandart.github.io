@@ -1,0 +1,2 @@
+Alegreya, Alegreya Sans, Noto Serif JP/KR/Thai/Devanagari, Noto Sans Arabic: SIL Open Font License 1.1 (https://openfontlicense.org).
+Bu klasordeki dosyalar yalnizca bu sayfalarda gecen harfleri icerir. / Subsets containing only the characters used on these pages.

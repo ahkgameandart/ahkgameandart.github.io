@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CALYVERA: どの村にも、迷路がある</title>
+<meta name="description" content="CALYVERAはAndroid向けの迷路ゲームです。秋の村が10、ステージは600、アリーナは毎週新しくなります。Google Playで近日公開。">
+<link rel="canonical" href="https://ahkgameandart.com/ja/calyvera/">
+<link rel="alternate" hreflang="en" href="https://ahkgameandart.com/calyvera/">
+<link rel="alternate" hreflang="tr" href="https://ahkgameandart.com/tr/calyvera/">
+<link rel="alternate" hreflang="de" href="https://ahkgameandart.com/de/calyvera/">
+<link rel="alternate" hreflang="fr" href="https://ahkgameandart.com/fr/calyvera/">
+<link rel="alternate" hreflang="es" href="https://ahkgameandart.com/es/calyvera/">
+<link rel="alternate" hreflang="it" href="https://ahkgameandart.com/it/calyvera/">
+<link rel="alternate" hreflang="pt-BR" href="https://ahkgameandart.com/pt/calyvera/">
+<link rel="alternate" hreflang="id" href="https://ahkgameandart.com/id/calyvera/">
+<link rel="alternate" hreflang="vi" href="https://ahkgameandart.com/vi/calyvera/">
+<link rel="alternate" hreflang="ru" href="https://ahkgameandart.com/ru/calyvera/">
+<link rel="alternate" hreflang="ja" href="https://ahkgameandart.com/ja/calyvera/">
+<link rel="alternate" hreflang="ko" href="https://ahkgameandart.com/ko/calyvera/">
+<link rel="alternate" hreflang="th" href="https://ahkgameandart.com/th/calyvera/">
+<link rel="alternate" hreflang="hi" href="https://ahkgameandart.com/hi/calyvera/">
+<link rel="alternate" hreflang="ar" href="https://ahkgameandart.com/ar/calyvera/">
+<link rel="alternate" hreflang="x-default" href="https://ahkgameandart.com/calyvera/">
+<meta name="theme-color" content="#2E1A0F">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CALYVERA">
+<meta property="og:title" content="CALYVERA: どの村にも、迷路がある">
+<meta property="og:description" content="CALYVERAはAndroid向けの迷路ゲームです。秋の村が10、ステージは600、アリーナは毎週新しくなります。Google Playで近日公開。">
+<meta property="og:url" content="https://ahkgameandart.com/ja/calyvera/">
+<meta property="og:image" content="https://ahkgameandart.com/assets/calyvera/paylas.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/calyvera/simge-96.png">
+<link rel="apple-touch-icon" href="/assets/calyvera/simge-180.png">
+<script>(function(h){h.add('js');var t;try{t=localStorage.getItem('calyvera-tema')}catch(e){}if(t?t=='gece':matchMedia('(prefers-color-scheme:dark)').matches)h.add('gece');try{if(!sessionStorage.getItem('calyvera-bulut')&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&!location.hash)h.add('bulutlu')}catch(e){}})(document.documentElement.classList)</script>
+<link rel="preload" href="/assets/calyvera/yazi/baslik-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/calyvera/calyvera.css?v=509958eb">
+<link rel="preload" as="image" type="image/webp" href="/assets/calyvera/koy-gunduz-dik.webp" media="(max-width:560px)">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "name": "CALYVERA", "description": "CALYVERAはAndroid向けの迷路ゲームです。秋の村が10、ステージは600、アリーナは毎週新しくなります。Google Playで近日公開。", "url": "https://ahkgameandart.com/ja/calyvera/", "image": "https://ahkgameandart.com/assets/calyvera/simge-512.png", "operatingSystem": "Android", "applicationCategory": "GameApplication", "gamePlatform": "Android", "playMode": "SinglePlayer", "inLanguage": ["en", "tr", "de", "fr", "es", "it", "pt-BR", "id", "vi", "ru", "ja", "ko", "th", "hi", "ar"], "author": {"@type": "Organization", "name": "AHK Game&Art", "url": "https://ahkgameandart.com/"}}</script>
+</head>
+<body>
+<a class="atla" href="#icerik">本文へ移動</a>
+<header class="ust ahsap">
+  <div class="ic">
+    <a class="marka" href="/ja/calyvera/" aria-current="page"><img src="/assets/calyvera/logo.webp" alt="CALYVERA" width="1256" height="396"></a>
+    <nav class="gez" id="gez" aria-label="メニュー">
+      <a href="#oyun">ゲーム</a>
+      <a href="#arena">アリーナ</a>
+      <a href="#resimler">ゲーム画面</a>
+      <a href="#bilgi">基本情報</a>
+      <a href="#yasal">規約とサポート</a>
+    </nav>
+    <div class="arac">
+      <button class="tema" type="button" data-gece="夜" data-gunduz="昼"><svg class="ay" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="gunes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3 7 7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg><span>夜</span></button>
+      <details class="diller">
+        <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span class="gizli">言語: </span>日本語</summary>
+        <ul><li><a href="/calyvera/" lang="en" hreflang="en">English</a></li><li><a href="/tr/calyvera/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/de/calyvera/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/fr/calyvera/" lang="fr" hreflang="fr">Français</a></li><li><a href="/es/calyvera/" lang="es" hreflang="es">Español</a></li><li><a href="/it/calyvera/" lang="it" hreflang="it">Italiano</a></li><li><a href="/pt/calyvera/" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/id/calyvera/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/vi/calyvera/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/ru/calyvera/" lang="ru" hreflang="ru">Русский</a></li><li><span aria-current="true" lang="ja">日本語</span></li><li><a href="/ko/calyvera/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/th/calyvera/" lang="th" hreflang="th">ไทย</a></li><li><a href="/hi/calyvera/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/ar/calyvera/" lang="ar" hreflang="ar">العربية</a></li></ul>
+      </details>
+      <button class="ac" type="button" aria-expanded="false" aria-controls="gez"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="gizli">メニュー</span></button>
+    </div>
+  </div>
+</header>
+<main id="icerik">
+
+<section class="acilis">
+  <picture><source media="(max-width:560px)" srcset="/assets/calyvera/koy-gunduz-dik.webp" width="1000" height="1396"><img class="koy" src="/assets/calyvera/koy-gunduz.webp" alt="上から見たCALYVERAの秋の村" width="2200" height="1238" fetchpriority="high"></picture>
+  <picture class="gc"><img class="koy g" data-src="/assets/calyvera/koy-gece.webp" data-srcset="/assets/calyvera/koy-gece-dik.webp 1000w, /assets/calyvera/koy-gece.webp 2200w" sizes="(max-width:560px) 45vw, 100vw" alt="" width="2200" height="1238"></picture>
+  <h1><img class="logo" src="/assets/calyvera/logo.webp" alt="CALYVERA" width="1256" height="396"></h1>
+  <div class="bulutlar" aria-hidden="true"></div>
+  <div class="yol" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="k" d="M100 0C99 22 97 33 89 42 80 52 73 50 62 60 50 70 42 66 30 76 18 85 8 84 0 100H100Z"/><path fill="currentColor" d="M100 0C99 22 97 33 89 42 80 52 73 50 62 60 50 70 42 66 30 76 18 85 8 84 0 100H100Z"/></svg><i></i><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="k" d="M0 0C2 18 2 30 9 40 17 51 27 50 36 57 47 65 52 71 65 74 80 78 92 86 100 100H0Z"/><path fill="currentColor" d="M0 0C2 18 2 30 9 40 17 51 27 50 36 57 47 65 52 71 65 74 80 78 92 86 100 100H0Z"/></svg></div>
+</section>
+
+<section class="giris">
+  <div class="ic">
+    <p class="slogan">どの村にも、迷路がある</p>
+    <p class="metin">石の壁のあいだで玉を転がし、鍵を見つけて、ポータルをめざしましょう。CALYVERAは、秋の10の村を舞台にしたAndroidスマートフォン向けの迷路ゲームです。</p>
+    <p class="durum">Google Playで近日公開</p>
+  </div>
+</section>
+
+<section class="bolum adimlar" id="oyun" aria-labelledby="b-oyun">
+  <div class="ic">
+    <div class="harita"><img src="/assets/calyvera/adim.webp" alt="上から見た迷路。玉、鍵、宝箱、ポータルが見える" width="1300" height="1300" loading="lazy" decoding="async"><b class="kalkan" style="left:56.0%;top:88.0%" aria-hidden="true">1</b><b class="kalkan" style="left:87.6%;top:40.4%" aria-hidden="true">2</b><b class="kalkan" style="left:44.4%;top:61.6%" aria-hidden="true">3</b><b class="kalkan" style="left:8.3%;top:40.2%" aria-hidden="true">4</b></div>
+    <div>
+      <h2 id="b-oyun">ステージでやること</h2>
+      <ol class="duraklar">
+        <li><b class="kalkan" aria-hidden="true">1</b><div><h3>出発する</h3><p>玉は迷路の端からスタートします。ジョイスティックか矢印ボタンで動かします。</p></div></li>
+        <li><b class="kalkan" aria-hidden="true">2</b><div><h3>鍵を見つける</h3><p>迷路の鍵をすべて集めるまで、出口は開きません。</p></div></li>
+        <li><b class="kalkan" aria-hidden="true">3</b><div><h3>宝箱を開ける</h3><p>中にはコインが入っています。宝箱はミニマップに出ないので、まわりをよく見てください。</p></div></li>
+        <li><b class="kalkan" aria-hidden="true">4</b><div><h3>ポータルに着く</h3><p>ここでステージ終了です。途中で時間が切れても、最後まで進めます。</p></div></li>
+      </ol>
+      <p class="uc">各ステージの星は3つ。ポータルに着くと1つ、宝箱を開けると1つ、時間内に終えると1つもらえます。</p>
+    </div>
+  </div>
+</section>
+
+<section class="bolum koyler" aria-labelledby="b-koy" style="padding-top:0">
+  <div class="ic"><h2 id="b-koy">10の村、10種類の壁</h2><p>荒い石、苔むしたれんが、木、青いルーン。どの村にも15のステージがあり、進むほど迷路は大きくなります。</p></div>
+  <ul class="duvarlar">
+    <li><img src="/assets/calyvera/duvar-01.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>第1の村</span></li>
+    <li><img src="/assets/calyvera/duvar-02.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>第2の村</span></li>
+    <li><img src="/assets/calyvera/duvar-03.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>第3の村</span></li>
+    <li><img src="/assets/calyvera/duvar-04.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>第4の村</span></li>
+    <li><img src="/assets/calyvera/duvar-05.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>第5の村</span></li>
+    <li><img src="/assets/calyvera/duvar-06.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>第6の村</span></li>
+    <li><img src="/assets/calyvera/duvar-07.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>第7の村</span></li>
+    <li><img src="/assets/calyvera/duvar-08.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>第8の村</span></li>
+    <li><img src="/assets/calyvera/duvar-09.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>第9の村</span></li>
+    <li><img src="/assets/calyvera/duvar-10.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>第10の村</span></li>
+  </ul>
+</section>
+
+<section class="bolum modlar" aria-labelledby="b-mod">
+  <div class="ic">
+    <div>
+      <h2 id="b-mod">4つのモード、600ステージ</h2>
+      <p class="ara">「かんたん」「ふつう」「むずかしい」の迷路は四角形です。「伝説」では壁が円を描き、ポータルは中央にあります。</p>
+      <table class="tablo">
+        <thead><tr><th scope="col">モード</th><th scope="col">鍵</th><th scope="col">宝箱</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><span class="mod m0">かんたん</span></th><td>1</td><td>1</td></tr>
+          <tr><th scope="row"><span class="mod m1">ふつう</span></th><td>2</td><td>1</td></tr>
+          <tr><th scope="row"><span class="mod m2">むずかしい</span></th><td>3</td><td>1</td></tr>
+          <tr><th scope="row"><span class="mod m3">伝説</span></th><td>4</td><td>2</td></tr>
+        </tbody>
+      </table>
+      <p class="dip">どの村も、15番目のステージでは鍵がもう1つ必要です。</p>
+    </div>
+    <img class="halka" src="/assets/calyvera/halka.webp" alt="伝説モード" width="1200" height="1096" loading="lazy" decoding="async">
+  </div>
+</section>
+
+<section class="bolum arena ahsap" id="arena" aria-labelledby="b-arena">
+  <div class="ic">
+    <div>
+      <h2 id="b-arena">アリーナは毎週新しく</h2>
+      <p class="ara" style="color:inherit">アリーナは、全員が同じ壁に挑む丸い迷路です。毎週月曜日の0:00(トルコ時間)に入れ替わり、ランキングも最初から始まります。</p>
+      <ul class="kurallar"><li>その週のいちばん速いタイムが記録になります。</li><li>一時停止しても、時間は止まりません。</li><li>泥に入ると、3秒間スピードが半分になります。</li><li>全員が「かんたん」のアリーナから始めます。</li></ul>
+    </div>
+    <img class="telefon" src="/assets/calyvera/ekran/ja/arena.webp" alt="今週のアリーナ" width="540" height="960" loading="lazy" decoding="async">
+  </div>
+</section>
+
+<section class="bolum yetenek" aria-labelledby="b-yet">
+  <div class="ic">
+    <img class="telefon" src="/assets/calyvera/ekran/ja/sunak.webp" alt="祭壇" width="540" height="960" loading="lazy" decoding="async">
+    <div>
+      <h2 id="b-yet">2つの能力と祭壇</h2>
+      <ul class="yet">
+        <li><img src="/assets/calyvera/hizlanma.webp" alt="" width="238" height="240" loading="lazy"><div><h3>スピード</h3><p>数秒のあいだ、玉が1.5倍の速さで転がります。</p></div></li>
+        <li><img src="/assets/calyvera/hayalet.webp" alt="" width="238" height="240" loading="lazy"><div><h3>ゴースト</h3><p>少しのあいだ、玉が内側の壁を通り抜けます。</p></div></li>
+      </ul>
+      <p class="taslar"><img src="/assets/calyvera/tas-mavi.webp" alt="ふつうの石" width="191" height="240" loading="lazy"><img src="/assets/calyvera/tas-mor.webp" alt="エピックの石" width="195" height="240" loading="lazy"><img src="/assets/calyvera/tas-sari.webp" alt="伝説の石" width="201" height="240" loading="lazy"></p>
+      <p class="tas-metin">村の15番目のステージでは、石が手に入ることがあります。祭壇で割ると、コインか能力のかけらが出ます。伝説の石からは、能力カードが出ることもあります。 <a href="/ja/calyvera/odds/">すべての確率を見る</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="bolum resimler" id="resimler" aria-labelledby="b-res">
+  <div class="ic"><h2 id="b-res">ゲーム画面</h2></div>
+  <div class="serit" tabindex="0" role="group" aria-labelledby="b-res">
+    <figure><img class="telefon" src="/assets/calyvera/ekran/ja/koy.webp" alt="あなたの村" width="540" height="960" loading="lazy" decoding="async"><figcaption>あなたの村</figcaption></figure>
+    <figure><img class="telefon" src="/assets/calyvera/ekran/ja/harita.webp" alt="ステージマップ" width="540" height="960" loading="lazy" decoding="async"><figcaption>ステージマップ</figcaption></figure>
+    <figure><img class="telefon" src="/assets/calyvera/ekran/ja/labirent.webp" alt="昼の迷路" width="540" height="960" loading="lazy" decoding="async"><figcaption>昼の迷路</figcaption></figure>
+    <figure><img class="telefon" src="/assets/calyvera/ekran/ja/gece.webp" alt="夜モード" width="540" height="960" loading="lazy" decoding="async"><figcaption>夜モード</figcaption></figure>
+    <figure><img class="telefon" src="/assets/calyvera/ekran/ja/efsane.webp" alt="伝説モード" width="540" height="960" loading="lazy" decoding="async"><figcaption>伝説モード</figcaption></figure>
+  </div>
+</section>
+
+<section class="bolum bilgi" id="bilgi" aria-labelledby="b-bilgi">
+  <div class="ic">
+    <div>
+      <h2 id="b-bilgi">基本情報</h2>
+      <dl class="liste">
+        <div><dt>対応機種</dt><dd>Androidスマートフォン(縦画面)</dd></div>
+        <div><dt>料金</dt><dd>無料で遊べます。一部のアイテムは有料です。</dd></div>
+        <div><dt>広告</dt><dd>ステージの合間の短い広告と、見たいときだけ見る報酬つき広告があります。広告なしパックですべての広告が消えます。</dd></div>
+        <div><dt>年齢</dt><dd>16歳以上</dd></div>
+        <div><dt>対応言語</dt><dd><span lang="en">English</span>, <span lang="tr">Türkçe</span>, <span lang="de">Deutsch</span>, <span lang="fr">Français</span>, <span lang="es">Español</span>, <span lang="it">Italiano</span>, <span lang="pt-BR">Português</span>, <span lang="id">Bahasa Indonesia</span>, <span lang="vi">Tiếng Việt</span>, <span lang="ru">Русский</span>, <span lang="ja">日本語</span>, <span lang="ko">한국어</span>, <span lang="th">ไทย</span>, <span lang="hi">हिन्दी</span>, <span lang="ar">العربية</span></dd></div>
+        <div><dt>インターネット</dt><dd>ステージはオフラインで遊べます。アリーナには接続が必要です。</dd></div>
+        <div><dt>アカウント</dt><dd>登録は不要です。進行状況はスマートフォンに保存されます。</dd></div>
+      </dl>
+    </div>
+    <div class="sirada">
+      <h2>これからの予定</h2>
+      <dl class="liste">
+        <div><dt>Google Play</dt><dd>公開の準備をしています。ダウンロードリンクはここに掲載します。</dd></div>
+        <div><dt>「ふつう」と「むずかしい」のアリーナ</dt><dd>プレイヤーが十分に集まったら開きます。</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="bolum" id="yasal" aria-labelledby="b-yasal">
+  <div class="ic">
+    <h2 id="b-yasal">規約とサポート</h2>
+    <ul class="belgeler">
+      <li><a href="/ja/calyvera/privacy/">プライバシーポリシー</a><p>モバイルゲームCALYVERAがデータを集め、使い、守る方法。</p></li>
+      <li><a href="/ja/calyvera/terms/">利用規約</a><p>CALYVERAのルール：公正なプレイ、名前、購入、仮想アイテム。</p></li>
+      <li><a href="/ja/calyvera/delete/">アカウントとデータの削除</a><p>CALYVERAのアカウントと関連データを削除する方法。</p></li>
+      <li><a href="/ja/calyvera/odds/">石の確率</a><p>CALYVERAの石から出る各報酬の確率。</p></li>
+    </ul>
+    <p class="destek">質問、不具合、アイデアはこちらへ: <a href="mailto:destek@ahkgameandart.com">destek@ahkgameandart.com</a></p>
+  </div>
+</section>
+
+</main>
+<footer class="alt ahsap">
+  <div class="ic">
+    <a href="/ja/calyvera/"><img class="logo" src="/assets/calyvera/logo.webp" alt="CALYVERA" width="1256" height="396" loading="lazy"></a>
+    <nav aria-label="規約とサポート"><ul><li><a href="/ja/calyvera/privacy/">プライバシーポリシー</a></li><li><a href="/ja/calyvera/terms/">利用規約</a></li><li><a href="/ja/calyvera/delete/">アカウントとデータの削除</a></li><li><a href="/ja/calyvera/odds/">石の確率</a></li><li><a href="mailto:destek@ahkgameandart.com">destek@ahkgameandart.com</a></li></ul></nav>
+    <nav class="dl" aria-label="言語"><ul><li><a href="/calyvera/" lang="en" hreflang="en">English</a></li><li><a href="/tr/calyvera/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/de/calyvera/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/fr/calyvera/" lang="fr" hreflang="fr">Français</a></li><li><a href="/es/calyvera/" lang="es" hreflang="es">Español</a></li><li><a href="/it/calyvera/" lang="it" hreflang="it">Italiano</a></li><li><a href="/pt/calyvera/" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/id/calyvera/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/vi/calyvera/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/ru/calyvera/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/ko/calyvera/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/th/calyvera/" lang="th" hreflang="th">ไทย</a></li><li><a href="/hi/calyvera/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/ar/calyvera/" lang="ar" hreflang="ar">العربية</a></li></ul></nav>
+    <p><a href="/">AHK Game&amp;Art</a>のゲーム</p>
+    <small>© 2026 AHK Game&amp;Art, Tolga Kayır. Google PlayはGoogle LLCの商標です。</small>
+  </div>
+</footer>
+<script src="/assets/calyvera/calyvera.js?v=33792ee2" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bebb06651a2a4e65af6d7702a330c7ad"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

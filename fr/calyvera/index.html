@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CALYVERA: Chaque village cache un labyrinthe</title>
+<meta name="description" content="CALYVERA est un jeu de labyrinthe pour Android : dix villages d&#x27;automne, 600 étapes et une nouvelle arène chaque semaine. Bientôt sur Google Play.">
+<link rel="canonical" href="https://ahkgameandart.com/fr/calyvera/">
+<link rel="alternate" hreflang="en" href="https://ahkgameandart.com/calyvera/">
+<link rel="alternate" hreflang="tr" href="https://ahkgameandart.com/tr/calyvera/">
+<link rel="alternate" hreflang="de" href="https://ahkgameandart.com/de/calyvera/">
+<link rel="alternate" hreflang="fr" href="https://ahkgameandart.com/fr/calyvera/">
+<link rel="alternate" hreflang="es" href="https://ahkgameandart.com/es/calyvera/">
+<link rel="alternate" hreflang="it" href="https://ahkgameandart.com/it/calyvera/">
+<link rel="alternate" hreflang="pt-BR" href="https://ahkgameandart.com/pt/calyvera/">
+<link rel="alternate" hreflang="id" href="https://ahkgameandart.com/id/calyvera/">
+<link rel="alternate" hreflang="vi" href="https://ahkgameandart.com/vi/calyvera/">
+<link rel="alternate" hreflang="ru" href="https://ahkgameandart.com/ru/calyvera/">
+<link rel="alternate" hreflang="ja" href="https://ahkgameandart.com/ja/calyvera/">
+<link rel="alternate" hreflang="ko" href="https://ahkgameandart.com/ko/calyvera/">
+<link rel="alternate" hreflang="th" href="https://ahkgameandart.com/th/calyvera/">
+<link rel="alternate" hreflang="hi" href="https://ahkgameandart.com/hi/calyvera/">
+<link rel="alternate" hreflang="ar" href="https://ahkgameandart.com/ar/calyvera/">
+<link rel="alternate" hreflang="x-default" href="https://ahkgameandart.com/calyvera/">
+<meta name="theme-color" content="#2E1A0F">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CALYVERA">
+<meta property="og:title" content="CALYVERA: Chaque village cache un labyrinthe">
+<meta property="og:description" content="CALYVERA est un jeu de labyrinthe pour Android : dix villages d&#x27;automne, 600 étapes et une nouvelle arène chaque semaine. Bientôt sur Google Play.">
+<meta property="og:url" content="https://ahkgameandart.com/fr/calyvera/">
+<meta property="og:image" content="https://ahkgameandart.com/assets/calyvera/paylas.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/calyvera/simge-96.png">
+<link rel="apple-touch-icon" href="/assets/calyvera/simge-180.png">
+<script>(function(h){h.add('js');var t;try{t=localStorage.getItem('calyvera-tema')}catch(e){}if(t?t=='gece':matchMedia('(prefers-color-scheme:dark)').matches)h.add('gece');try{if(!sessionStorage.getItem('calyvera-bulut')&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&!location.hash)h.add('bulutlu')}catch(e){}})(document.documentElement.classList)</script>
+<link rel="preload" href="/assets/calyvera/yazi/baslik-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/calyvera/calyvera.css?v=509958eb">
+<link rel="preload" as="image" type="image/webp" href="/assets/calyvera/koy-gunduz-dik.webp" media="(max-width:560px)">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "name": "CALYVERA", "description": "CALYVERA est un jeu de labyrinthe pour Android : dix villages d'automne, 600 étapes et une nouvelle arène chaque semaine. Bientôt sur Google Play.", "url": "https://ahkgameandart.com/fr/calyvera/", "image": "https://ahkgameandart.com/assets/calyvera/simge-512.png", "operatingSystem": "Android", "applicationCategory": "GameApplication", "gamePlatform": "Android", "playMode": "SinglePlayer", "inLanguage": ["en", "tr", "de", "fr", "es", "it", "pt-BR", "id", "vi", "ru", "ja", "ko", "th", "hi", "ar"], "author": {"@type": "Organization", "name": "AHK Game&Art", "url": "https://ahkgameandart.com/"}}</script>
+</head>
+<body>
+<a class="atla" href="#icerik">Aller au contenu</a>
+<header class="ust ahsap">
+  <div class="ic">
+    <a class="marka" href="/fr/calyvera/" aria-current="page"><img src="/assets/calyvera/logo.webp" alt="CALYVERA" width="1256" height="396"></a>
+    <nav class="gez" id="gez" aria-label="Menu">
+      <a href="#oyun">Le jeu</a>
+      <a href="#arena">Arène</a>
+      <a href="#resimler">Images</a>
+      <a href="#bilgi">Bon à savoir</a>
+      <a href="#yasal">Mentions légales et aide</a>
+    </nav>
+    <div class="arac">
+      <button class="tema" type="button" data-gece="Nuit" data-gunduz="Jour"><svg class="ay" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="gunes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3 7 7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg><span>Nuit</span></button>
+      <details class="diller">
+        <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span class="gizli">Langue: </span>Français</summary>
+        <ul><li><a href="/calyvera/" lang="en" hreflang="en">English</a></li><li><a href="/tr/calyvera/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/de/calyvera/" lang="de" hreflang="de">Deutsch</a></li><li><span aria-current="true" lang="fr">Français</span></li><li><a href="/es/calyvera/" lang="es" hreflang="es">Español</a></li><li><a href="/it/calyvera/" lang="it" hreflang="it">Italiano</a></li><li><a href="/pt/calyvera/" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/id/calyvera/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/vi/calyvera/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/ru/calyvera/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/ja/calyvera/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/calyvera/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/th/calyvera/" lang="th" hreflang="th">ไทย</a></li><li><a href="/hi/calyvera/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/ar/calyvera/" lang="ar" hreflang="ar">العربية</a></li></ul>
+      </details>
+      <button class="ac" type="button" aria-expanded="false" aria-controls="gez"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="gizli">Menu</span></button>
+    </div>
+  </div>
+</header>
+<main id="icerik">
+
+<section class="acilis">
+  <picture><source media="(max-width:560px)" srcset="/assets/calyvera/koy-gunduz-dik.webp" width="1000" height="1396"><img class="koy" src="/assets/calyvera/koy-gunduz.webp" alt="Le village d&#x27;automne de CALYVERA vu d&#x27;en haut" width="2200" height="1238" fetchpriority="high"></picture>
+  <picture class="gc"><img class="koy g" data-src="/assets/calyvera/koy-gece.webp" data-srcset="/assets/calyvera/koy-gece-dik.webp 1000w, /assets/calyvera/koy-gece.webp 2200w" sizes="(max-width:560px) 45vw, 100vw" alt="" width="2200" height="1238"></picture>
+  <h1><img class="logo" src="/assets/calyvera/logo.webp" alt="CALYVERA" width="1256" height="396"></h1>
+  <div class="bulutlar" aria-hidden="true"></div>
+  <div class="yol" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="k" d="M100 0C99 22 97 33 89 42 80 52 73 50 62 60 50 70 42 66 30 76 18 85 8 84 0 100H100Z"/><path fill="currentColor" d="M100 0C99 22 97 33 89 42 80 52 73 50 62 60 50 70 42 66 30 76 18 85 8 84 0 100H100Z"/></svg><i></i><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="k" d="M0 0C2 18 2 30 9 40 17 51 27 50 36 57 47 65 52 71 65 74 80 78 92 86 100 100H0Z"/><path fill="currentColor" d="M0 0C2 18 2 30 9 40 17 51 27 50 36 57 47 65 52 71 65 74 80 78 92 86 100 100H0Z"/></svg></div>
+</section>
+
+<section class="giris">
+  <div class="ic">
+    <p class="slogan">Chaque village cache un labyrinthe</p>
+    <p class="metin">Fais rouler la boule entre les murs de pierre, trouve la clé et rejoins le portail. CALYVERA est un jeu de labyrinthe pour téléphones Android, situé dans dix villages d&#x27;automne.</p>
+    <p class="durum">Bientôt sur Google Play</p>
+  </div>
+</section>
+
+<section class="bolum adimlar" id="oyun" aria-labelledby="b-oyun">
+  <div class="ic">
+    <div class="harita"><img src="/assets/calyvera/adim.webp" alt="Un labyrinthe vu d&#x27;en haut : la boule, la clé, le coffre et le portail" width="1300" height="1300" loading="lazy" decoding="async"><b class="kalkan" style="left:56.0%;top:88.0%" aria-hidden="true">1</b><b class="kalkan" style="left:87.6%;top:40.4%" aria-hidden="true">2</b><b class="kalkan" style="left:44.4%;top:61.6%" aria-hidden="true">3</b><b class="kalkan" style="left:8.3%;top:40.2%" aria-hidden="true">4</b></div>
+    <div>
+      <h2 id="b-oyun">Ce que tu fais dans une étape</h2>
+      <ol class="duraklar">
+        <li><b class="kalkan" aria-hidden="true">1</b><div><h3>Pars</h3><p>La boule part du bord du labyrinthe. Tu la diriges avec un joystick ou avec des flèches.</p></div></li>
+        <li><b class="kalkan" aria-hidden="true">2</b><div><h3>Trouve la clé</h3><p>La sortie reste fermée tant que tu n&#x27;as pas toutes les clés du labyrinthe.</p></div></li>
+        <li><b class="kalkan" aria-hidden="true">3</b><div><h3>Ouvre le coffre</h3><p>Il contient des pièces. La mini-carte ne montre pas le coffre : regarde bien autour de toi.</p></div></li>
+        <li><b class="kalkan" aria-hidden="true">4</b><div><h3>Rejoins le portail</h3><p>L&#x27;étape se termine ici. Si le temps s&#x27;écoule en route, tu peux quand même la finir.</p></div></li>
+      </ol>
+      <p class="uc">Chaque étape a trois étoiles : une pour le portail, une pour le coffre, une si tu arrives avant la fin du temps.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bolum koyler" aria-labelledby="b-koy" style="padding-top:0">
+  <div class="ic"><h2 id="b-koy">Dix villages, dix sortes de murs</h2><p>Pierre brute, brique moussue, bois, runes bleues. Chaque village a 15 étapes, et les labyrinthes grandissent au fil du jeu.</p></div>
+  <ul class="duvarlar">
+    <li><img src="/assets/calyvera/duvar-01.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>Village 1</span></li>
+    <li><img src="/assets/calyvera/duvar-02.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>Village 2</span></li>
+    <li><img src="/assets/calyvera/duvar-03.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>Village 3</span></li>
+    <li><img src="/assets/calyvera/duvar-04.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>Village 4</span></li>
+    <li><img src="/assets/calyvera/duvar-05.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>Village 5</span></li>
+    <li><img src="/assets/calyvera/duvar-06.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>Village 6</span></li>
+    <li><img src="/assets/calyvera/duvar-07.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>Village 7</span></li>
+    <li><img src="/assets/calyvera/duvar-08.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>Village 8</span></li>
+    <li><img src="/assets/calyvera/duvar-09.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>Village 9</span></li>
+    <li><img src="/assets/calyvera/duvar-10.webp" alt="" width="620" height="620" loading="lazy" decoding="async"><span>Village 10</span></li>
+  </ul>
+</section>
+
+<section class="bolum modlar" aria-labelledby="b-mod">
+  <div class="ic">
+    <div>
+      <h2 id="b-mod">Quatre modes, 600 étapes</h2>
+      <p class="ara">En Facile, Normal et Difficile, les labyrinthes sont carrés. En Légende, les murs tournent en cercle et le portail t&#x27;attend au centre.</p>
+      <table class="tablo">
+        <thead><tr><th scope="col">Mode</th><th scope="col">Clés</th><th scope="col">Coffres</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><span class="mod m0">Facile</span></th><td>1</td><td>1</td></tr>
+          <tr><th scope="row"><span class="mod m1">Normal</span></th><td>2</td><td>1</td></tr>
+          <tr><th scope="row"><span class="mod m2">Difficile</span></th><td>3</td><td>1</td></tr>
+          <tr><th scope="row"><span class="mod m3">Légende</span></th><td>4</td><td>2</td></tr>
+        </tbody>
+      </table>
+      <p class="dip">La 15e étape de chaque village demande une clé de plus.</p>
+    </div>
+    <img class="halka" src="/assets/calyvera/halka.webp" alt="Mode Légende" width="1200" height="1096" loading="lazy" decoding="async">
+  </div>
+</section>
+
+<section class="bolum arena ahsap" id="arena" aria-labelledby="b-arena">
+  <div class="ic">
+    <div>
+      <h2 id="b-arena">Une nouvelle arène chaque semaine</h2>
+      <p class="ara" style="color:inherit">L&#x27;arène est un labyrinthe rond dont les murs sont les mêmes pour tous. Elle change chaque lundi à 00 h 00, heure de Turquie, et le classement repart de zéro.</p>
+      <ul class="kurallar"><li>Ton meilleur temps de la semaine compte.</li><li>Le chrono tourne toujours, même en pause.</li><li>La boue divise ta vitesse par deux pendant 3 secondes.</li><li>Tout le monde commence dans l&#x27;arène Facile.</li></ul>
+    </div>
+    <img class="telefon" src="/assets/calyvera/ekran/fr/arena.webp" alt="Arène de la semaine" width="540" height="960" loading="lazy" decoding="async">
+  </div>
+</section>
+
+<section class="bolum yetenek" aria-labelledby="b-yet">
+  <div class="ic">
+    <img class="telefon" src="/assets/calyvera/ekran/fr/sunak.webp" alt="L&#x27;autel" width="540" height="960" loading="lazy" decoding="async">
+    <div>
+      <h2 id="b-yet">Deux pouvoirs et un autel</h2>
+      <ul class="yet">
+        <li><img src="/assets/calyvera/hizlanma.webp" alt="" width="238" height="240" loading="lazy"><div><h3>Vitesse</h3><p>Pendant quelques secondes, la boule roule une fois et demie plus vite.</p></div></li>
+        <li><img src="/assets/calyvera/hayalet.webp" alt="" width="238" height="240" loading="lazy"><div><h3>Fantôme</h3><p>Un court instant, la boule traverse les murs intérieurs.</p></div></li>
+      </ul>
+      <p class="taslar"><img src="/assets/calyvera/tas-mavi.webp" alt="Pierre commune" width="191" height="240" loading="lazy"><img src="/assets/calyvera/tas-mor.webp" alt="Pierre épique" width="195" height="240" loading="lazy"><img src="/assets/calyvera/tas-sari.webp" alt="Pierre légendaire" width="201" height="240" loading="lazy"></p>
+      <p class="tas-metin">La 15e étape d&#x27;un village peut donner une pierre. Brise-la à l&#x27;autel : elle contient des pièces, des morceaux de pouvoir ou, dans une Pierre légendaire, parfois une carte de pouvoir entière. <a href="/fr/calyvera/odds/">Voir toutes les probabilités</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="bolum resimler" id="resimler" aria-labelledby="b-res">
+  <div class="ic"><h2 id="b-res">Images du jeu</h2></div>
+  <div class="serit" tabindex="0" role="group" aria-labelledby="b-res">
+    <figure><img class="telefon" src="/assets/calyvera/ekran/fr/koy.webp" alt="Ton village" width="540" height="960" loading="lazy" decoding="async"><figcaption>Ton village</figcaption></figure>
+    <figure><img class="telefon" src="/assets/calyvera/ekran/fr/harita.webp" alt="Carte des étapes" width="540" height="960" loading="lazy" decoding="async"><figcaption>Carte des étapes</figcaption></figure>
+    <figure><img class="telefon" src="/assets/calyvera/ekran/fr/labirent.webp" alt="Un labyrinthe de jour" width="540" height="960" loading="lazy" decoding="async"><figcaption>Un labyrinthe de jour</figcaption></figure>
+    <figure><img class="telefon" src="/assets/calyvera/ekran/fr/gece.webp" alt="Mode nuit" width="540" height="960" loading="lazy" decoding="async"><figcaption>Mode nuit</figcaption></figure>
+    <figure><img class="telefon" src="/assets/calyvera/ekran/fr/efsane.webp" alt="Mode Légende" width="540" height="960" loading="lazy" decoding="async"><figcaption>Mode Légende</figcaption></figure>
+  </div>
+</section>
+
+<section class="bolum bilgi" id="bilgi" aria-labelledby="b-bilgi">
+  <div class="ic">
+    <div>
+      <h2 id="b-bilgi">Bon à savoir</h2>
+      <dl class="liste">
+        <div><dt>Appareil</dt><dd>Téléphones Android, à la verticale</dd></div>
+        <div><dt>Prix</dt><dd>Jeu gratuit. Certains articles s&#x27;achètent avec de l&#x27;argent réel.</dd></div>
+        <div><dt>Publicité</dt><dd>De courtes pubs entre les étapes, et des pubs à récompense si tu le souhaites. Le Pack sans pub les désactive toutes.</dd></div>
+        <div><dt>Âge</dt><dd>16 ans et plus</dd></div>
+        <div><dt>Langues</dt><dd><span lang="en">English</span>, <span lang="tr">Türkçe</span>, <span lang="de">Deutsch</span>, <span lang="fr">Français</span>, <span lang="es">Español</span>, <span lang="it">Italiano</span>, <span lang="pt-BR">Português</span>, <span lang="id">Bahasa Indonesia</span>, <span lang="vi">Tiếng Việt</span>, <span lang="ru">Русский</span>, <span lang="ja">日本語</span>, <span lang="ko">한국어</span>, <span lang="th">ไทย</span>, <span lang="hi">हिन्दी</span>, <span lang="ar">العربية</span></dd></div>
+        <div><dt>Internet</dt><dd>Les étapes se jouent hors ligne. L&#x27;arène a besoin d&#x27;une connexion.</dd></div>
+        <div><dt>Compte</dt><dd>Aucune inscription. Ta progression est enregistrée sur ton téléphone.</dd></div>
+      </dl>
+    </div>
+    <div class="sirada">
+      <h2>À venir</h2>
+      <dl class="liste">
+        <div><dt>Google Play</dt><dd>Nous préparons la sortie. Le lien de téléchargement apparaîtra ici.</dd></div>
+        <div><dt>Arènes Normal et Difficile</dt><dd>Elles ouvriront quand il y aura assez de joueurs.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="bolum" id="yasal" aria-labelledby="b-yasal">
+  <div class="ic">
+    <h2 id="b-yasal">Mentions légales et aide</h2>
+    <ul class="belgeler">
+      <li><a href="/fr/calyvera/privacy/">Politique de confidentialité</a><p>Comment le jeu mobile CALYVERA collecte, utilise et protège vos données.</p></li>
+      <li><a href="/fr/calyvera/terms/">Conditions d&#x27;utilisation</a><p>Les règles de CALYVERA : jeu équitable, noms, achats et objets virtuels.</p></li>
+      <li><a href="/fr/calyvera/delete/">Supprimer votre compte et vos données</a><p>Comment supprimer votre compte CALYVERA et les données associées.</p></li>
+      <li><a href="/fr/calyvera/odds/">Probabilités des pierres</a><p>La probabilité de chaque récompense des pierres de CALYVERA.</p></li>
+    </ul>
+    <p class="destek">Une question, un bug, une idée ? Écris-nous : <a href="mailto:destek@ahkgameandart.com">destek@ahkgameandart.com</a></p>
+  </div>
+</section>
+
+</main>
+<footer class="alt ahsap">
+  <div class="ic">
+    <a href="/fr/calyvera/"><img class="logo" src="/assets/calyvera/logo.webp" alt="CALYVERA" width="1256" height="396" loading="lazy"></a>
+    <nav aria-label="Mentions légales et aide"><ul><li><a href="/fr/calyvera/privacy/">Politique de confidentialité</a></li><li><a href="/fr/calyvera/terms/">Conditions d&#x27;utilisation</a></li><li><a href="/fr/calyvera/delete/">Supprimer votre compte et vos données</a></li><li><a href="/fr/calyvera/odds/">Probabilités des pierres</a></li><li><a href="mailto:destek@ahkgameandart.com">destek@ahkgameandart.com</a></li></ul></nav>
+    <nav class="dl" aria-label="Langue"><ul><li><a href="/calyvera/" lang="en" hreflang="en">English</a></li><li><a href="/tr/calyvera/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/de/calyvera/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/calyvera/" lang="es" hreflang="es">Español</a></li><li><a href="/it/calyvera/" lang="it" hreflang="it">Italiano</a></li><li><a href="/pt/calyvera/" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/id/calyvera/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/vi/calyvera/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/ru/calyvera/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/ja/calyvera/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/calyvera/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/th/calyvera/" lang="th" hreflang="th">ไทย</a></li><li><a href="/hi/calyvera/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/ar/calyvera/" lang="ar" hreflang="ar">العربية</a></li></ul></nav>
+    <p>Un jeu d&#x27;<a href="/">AHK Game&amp;Art</a></p>
+    <small>© 2026 AHK Game&amp;Art, Tolga Kayır. Google Play est une marque de Google LLC.</small>
+  </div>
+</footer>
+<script src="/assets/calyvera/calyvera.js?v=33792ee2" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bebb06651a2a4e65af6d7702a330c7ad"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
