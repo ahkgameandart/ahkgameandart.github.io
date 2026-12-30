@@ -208,7 +208,7 @@ html:is(:lang(ja),:lang(ko),:lang(th),:lang(hi),:lang(ar)) .yasal h2{line-height
 .yasal th{border-bottom-width:2px}
 .yasal a{overflow-wrap:break-word}
 
-@media(max-width:1020px){
+@media(max-width:1200px){
   .gez{display:none;order:4;width:100%;margin:0;padding:4px 0 14px;font-size:19px}
   .gez a{width:100%;padding:11px 0;border-top:1px solid #553520}
   .ust .ic{flex-wrap:wrap}.gez.acik{display:flex}.arac{margin-inline-start:auto}
