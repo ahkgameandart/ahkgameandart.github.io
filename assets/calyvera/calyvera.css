@@ -49,7 +49,11 @@ a:hover{text-decoration-thickness:2px}
 /* ust serit */
 .ust{position:sticky;top:0;z-index:10;box-shadow:inset 0 -2px 0 #6B4322}
 .ust .ic{display:flex;align-items:center;gap:8px 28px;min-height:66px}
-.marka img{height:44px;width:auto}
+.marka{display:flex;align-items:center;gap:12px;min-height:44px}
+.marka .im{height:46px;width:auto}.marka .ya{height:19px;width:auto}
+.oyunm{padding-inline-start:18px;border-inline-start:1px solid #6B4322}
+.oyunm img{height:40px;width:auto}
+@media(min-width:1201px){.oyunm{display:none}}
 .gez{display:flex;flex-wrap:wrap;gap:4px 26px;margin-inline-start:auto;font-size:18px}
 html:is(:lang(ja),:lang(ko),:lang(th),:lang(hi),:lang(ar)) .gez{font-size:15.5px}
 .gez a{text-decoration:none;padding:8px 0}
@@ -237,7 +241,8 @@ html:is(:lang(ja),:lang(ko),:lang(th),:lang(hi),:lang(ar)) .yasal h2{line-height
 }
 @media(max-width:560px){
   .ic{width:calc(100% - 40px)}
-  .marka img{height:36px}
+  .marka{gap:9px}.marka .im{height:38px}.marka .ya{height:14px}
+  .oyunm{display:none}
   .ust .ic{min-height:58px;gap:0 6px}
   .tema span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .arac{gap:0}.arac button,.diller summary{padding:0 8px;font-size:15px}
@@ -248,6 +253,7 @@ html:is(:lang(ja),:lang(ko),:lang(th),:lang(hi),:lang(ar)) .yasal h2{line-height
   .yet li{grid-template-columns:72px 1fr;gap:16px}
   .taslar img{height:76px}
 }
-@media(max-width:370px){.diller summary{font-size:0}.diller li>*{font-size:15px;padding-inline:8px}}
+@media(max-width:480px){html:is(:lang(pt),:lang(id),:lang(vi),:lang(ru)) .diller summary{font-size:0}}
+@media(max-width:370px){.marka .ya{height:12px}.marka{gap:7px}.marka .im{height:34px}.arac button,.diller summary{padding:0 6px}.diller summary{font-size:0}.diller li>*{font-size:15px;padding-inline:8px}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}.bulutlar{display:none!important}}
 @media print{.ust,.alt,.yasal .geri{display:none}body{background:#fff;color:#000}}
